@@ -1,29 +1,15 @@
 {
-    "update_time": "2026-11-28 06:36:06",
+    "update_time": "2026-12-02 20:21:12",
     "lotto649": {
-        "predict_numbers": [
-            11,
-            20,
-            27,
-            32,
-            37,
-            47
-        ],
-        "special_number": 5,
-        "status": "Success",
-        "data_count": 69
+        "predict_numbers": [],
+        "special_number": null,
+        "status": "Error",
+        "data_count": 0
     },
     "superlotto": {
-        "predict_numbers": [
-            1,
-            14,
-            18,
-            21,
-            31,
-            35
-        ],
-        "special_number": 4,
-        "status": "Success",
-        "data_count": 69
+        "predict_numbers": [],
+        "special_number": null,
+        "status": "Error",
+        "data_count": 0
     }
 }
